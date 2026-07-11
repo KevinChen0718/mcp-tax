@@ -1,0 +1,40 @@
+{
+  "name": "mcp-tax",
+  "version": "0.1.0",
+  "description": "How much token tax are your MCP servers charging you? Scan your MCP configs and get a shareable tax receipt. 你裝的 MCP 每天在收你多少 token 稅？一行指令，一張稅單。",
+  "bin": {
+    "mcp-tax": "./mcp-tax.js"
+  },
+  "files": [
+    "mcp-tax.js",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "context-window",
+    "token",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Kevin Chen (KevinChen0718)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KevinChen0718/mcp-tax.git"
+  },
+  "homepage": "https://github.com/KevinChen0718/mcp-tax#readme",
+  "bugs": {
+    "url": "https://github.com/KevinChen0718/mcp-tax/issues"
+  }
+}
