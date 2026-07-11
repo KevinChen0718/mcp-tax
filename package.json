@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "How much token tax are your MCP servers charging you? Scan your MCP configs and get a shareable tax receipt. 你裝的 MCP 每天在收你多少 token 稅？一行指令，一張稅單。",
   "bin": {
-    "mcp-tax": "./mcp-tax.js"
+    "mcp-tax": "mcp-tax.js"
   },
   "files": [
     "mcp-tax.js",
