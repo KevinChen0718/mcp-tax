@@ -74,6 +74,15 @@ Auto-scan order (merged, first occurrence wins for duplicate names):
 - 執行本工具＝會實際啟動你設定檔裡的 `command`，請只掃你信任的設定檔。
 - 本工具自己不發任何網路請求、不裝任何套件、不回傳任何資料。
 
+## 繳太多怎麼辦 / Paying too much?
+
+看完稅單發現稅率嚇人？四招減稅，由快到慢：
+
+1. **退租沒在用的。** MCP 是「常駐」稅：不管這則訊息有沒有用到它，AI 都要重讀一遍它的說明書。一個月沒碰過的 server 直接從設定拆掉，要用再裝回來，立刻減稅。
+2. **分專案裝，不要全域裝。** Claude Code 支援專案層的 `.mcp.json`——爬蟲用的 server 只放在爬蟲專案的資料夾，寫文件的專案不必背著它。最有感的一招。
+3. **同類服務挑輕的。** 同樣功能不同家，說明書重量可以差好幾倍（看看上面 demo：sequential-thinking 一個工具 996 tokens，比 memory 全家 9 個工具還重）。裝之前先跑一次 `npx mcp-tax` 比價。
+4. **改用「按需載入」的形態。** 很多事不必用 MCP：CLI 工具和 skill 是用到才載入、不佔常駐空間。部分 client（如新版 Claude Code）已有工具延遲載入可以緩解，但不是每個 client 都有——稅單上的數字就是你最壞情況的底。
+
 ## Test
 
 ```bash
