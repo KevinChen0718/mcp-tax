@@ -9,6 +9,10 @@ npx mcp-tax
 
 One command. One receipt. Zero dependencies.
 
+![mcp-tax receipt demo](docs/tax-receipt-demo.png)
+
+*示範稅單：5 個常見的公開 MCP server（playwright／filesystem／memory／everything／sequential-thinking），61 個工具、9,244 tokens——AI 還沒聽你說半句話，4.62% 的腦容量就先繳出去了。*
+
 ## The idea / 核心概念
 
 Every MCP tool you install ships an instruction manual (its tool schema). Your AI has to re-read **all** of them on **every single message** — before it even starts working on your question. Manuals aren't free: they eat your context window and, on API pricing, your money.
